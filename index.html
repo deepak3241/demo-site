@@ -1,0 +1,1621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B Wholesale Cloth House — Divine Kurtis & Suits</title>
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Hind:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --saffron:#e8821a;
+  --saffron-light:#f5a84c;
+  --saffron-glow:#ffd280;
+  --maroon:#7b1c2e;
+  --maroon-light:#a02540;
+  --purple:#4a1260;
+  --purple-light:#6b1e88;
+  --cream:#fff8ee;
+  --cream-dark:#f5e8d0;
+  --gold:#d4a017;
+  --gold-light:#f0c040;
+  --white:#fffdf8;
+  --dark:#1a0a05;
+  --text:#3a1a0a;
+  --text-light:#7a4a2a;
+}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--cream);
+  color:var(--text);
+  font-family:'Hind',sans-serif;
+  overflow-x:hidden;
+  cursor:default;
+}
+
+/* ══ DIVINE PATTERN OVERLAY ══ */
+body::before{
+  content:'';
+  position:fixed;inset:0;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(232,130,26,0.06) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(74,18,96,0.06) 0%, transparent 50%),
+    url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23e8821a' fill-opacity='0.04'%3E%3Cpath d='M30 0 L35 25 L60 30 L35 35 L30 60 L25 35 L0 30 L25 25Z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  pointer-events:none;z-index:0;
+}
+
+/* ══ TOP ANNOUNCEMENT BAR ══ */
+.announce-bar{
+  background:linear-gradient(90deg,var(--maroon),var(--purple),var(--maroon));
+  color:var(--saffron-glow);
+  text-align:center;padding:9px 16px;
+  font-size:0.75rem;letter-spacing:2px;
+  font-family:'Hind',sans-serif;font-weight:500;
+  position:relative;z-index:200;
+  animation:shimmerBg 6s linear infinite;
+}
+@keyframes shimmerBg{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+.announce-bar span{color:#fff;margin:0 6px;}
+
+/* ══ NAVBAR ══ */
+nav{
+  position:sticky;top:0;z-index:150;
+  background:rgba(255,248,238,0.97);
+  backdrop-filter:blur(12px);
+  border-bottom:2px solid transparent;
+  border-image:linear-gradient(90deg,var(--maroon),var(--saffron),var(--gold),var(--saffron),var(--maroon)) 1;
+  padding:0 40px;
+  display:flex;align-items:center;justify-content:space-between;
+  box-shadow:0 4px 30px rgba(123,28,46,0.12);
+}
+.nav-brand{
+  display:flex;flex-direction:column;
+  padding:10px 0;
+}
+.nav-brand-main{
+  font-family:'Yatra One',cursive;
+  font-size:1.45rem;color:var(--maroon);
+  letter-spacing:1px;line-height:1.1;
+}
+.nav-brand-sub{
+  font-size:0.6rem;letter-spacing:4px;text-transform:uppercase;
+  color:var(--saffron);font-family:'Hind',sans-serif;font-weight:500;
+}
+.nav-om{
+  font-family:'Yatra One',cursive;
+  font-size:1.4rem;color:var(--saffron);
+  margin-right:10px;
+  text-shadow:0 0 10px rgba(232,130,26,0.4);
+}
+.nav-links{
+  display:flex;gap:28px;list-style:none;align-items:center;
+}
+.nav-links a{
+  color:var(--text);text-decoration:none;
+  font-size:0.8rem;letter-spacing:1px;font-weight:500;
+  transition:color 0.3s;position:relative;
+}
+.nav-links a::after{
+  content:'';position:absolute;bottom:-3px;left:0;right:0;height:2px;
+  background:var(--saffron);transform:scaleX(0);transition:transform 0.3s;
+}
+.nav-links a:hover{color:var(--saffron);}
+.nav-links a:hover::after{transform:scaleX(1);}
+.nav-right{display:flex;align-items:center;gap:14px;}
+.basket-btn{
+  position:relative;
+  background:linear-gradient(135deg,var(--maroon),var(--maroon-light));
+  color:#fff;border:none;padding:9px 18px;
+  border-radius:4px;cursor:pointer;
+  font-family:'Hind',sans-serif;font-size:0.78rem;letter-spacing:1px;font-weight:600;
+  display:flex;align-items:center;gap:8px;
+  transition:transform 0.2s,box-shadow 0.2s;
+  box-shadow:0 4px 15px rgba(123,28,46,0.3);
+}
+.basket-btn:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(123,28,46,0.4);}
+.basket-count{
+  background:var(--saffron);color:#fff;
+  border-radius:50%;width:20px;height:20px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:0.65rem;font-weight:700;
+}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;}
+.hamburger span{width:24px;height:2px;background:var(--maroon);border-radius:2px;transition:0.3s;}
+
+/* ══ HERO ══ */
+#hero{
+  min-height:90vh;
+  display:flex;align-items:center;
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1a0820 0%,#3d0f1e 35%,#1a0820 60%,#0f0510 100%);
+}
+.hero-mandala{
+  position:absolute;right:-100px;top:50%;transform:translateY(-50%);
+  width:700px;height:700px;opacity:0.08;
+  background:
+    radial-gradient(circle,transparent 20%,rgba(232,130,26,0.3) 21%,rgba(232,130,26,0.3) 22%,transparent 23%) 0 0 / 30px 30px,
+    radial-gradient(circle at 50% 50%,rgba(212,160,23,0.2) 0%,transparent 70%);
+  border-radius:50%;
+  border:2px solid rgba(232,130,26,0.15);
+  animation:mandalaSpin 40s linear infinite;
+}
+.hero-mandala::before{
+  content:'';position:absolute;inset:40px;border-radius:50%;
+  border:1px solid rgba(212,160,23,0.2);
+  animation:mandalaSpin 20s linear infinite reverse;
+}
+.hero-mandala::after{
+  content:'';position:absolute;inset:80px;border-radius:50%;
+  border:1px solid rgba(232,130,26,0.15);
+}
+@keyframes mandalaSpin{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
+
+.hero-glow{
+  position:absolute;left:-200px;top:50%;transform:translateY(-50%);
+  width:600px;height:600px;
+  background:radial-gradient(circle,rgba(232,130,26,0.15) 0%,transparent 70%);
+  border-radius:50%;
+  animation:glowPulse 4s ease-in-out infinite;
+}
+@keyframes glowPulse{0%,100%{opacity:0.5;transform:translateY(-50%) scale(1);}50%{opacity:1;transform:translateY(-50%) scale(1.1);}}
+
+.hero-content{
+  position:relative;z-index:2;
+  padding:80px 60px;
+  max-width:680px;
+  animation:fadeUp 1s cubic-bezier(0.16,1,0.3,1) both;
+}
+@keyframes fadeUp{from{opacity:0;transform:translateY(50px);}to{opacity:1;transform:translateY(0);}}
+.hero-om{
+  font-family:'Yatra One',cursive;
+  font-size:2.5rem;color:var(--saffron);
+  display:block;margin-bottom:8px;
+  text-shadow:0 0 20px rgba(232,130,26,0.6);
+  animation:omGlow 3s ease-in-out infinite;
+}
+@keyframes omGlow{0%,100%{text-shadow:0 0 20px rgba(232,130,26,0.6);}50%{text-shadow:0 0 40px rgba(232,130,26,0.9),0 0 60px rgba(212,160,23,0.5);}}
+.hero-tag{
+  font-size:0.7rem;letter-spacing:5px;text-transform:uppercase;
+  color:var(--gold-light);margin-bottom:18px;font-weight:500;
+  display:flex;align-items:center;gap:10px;
+}
+.hero-tag::before,.hero-tag::after{content:'✦';font-size:0.6rem;color:var(--saffron);}
+.hero-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(2.8rem,5vw,4.5rem);
+  font-weight:700;line-height:1.1;
+  color:#fff;
+}
+.hero-title em{
+  font-style:italic;
+  background:linear-gradient(135deg,var(--saffron-light),var(--gold-light),var(--saffron));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+.hero-sub{
+  margin-top:18px;
+  color:rgba(255,248,238,0.65);
+  font-size:1rem;line-height:1.8;
+  font-family:'Hind',sans-serif;
+}
+.hero-divider{
+  display:flex;align-items:center;gap:12px;
+  margin:28px 0;
+}
+.hero-divider-line{flex:1;height:1px;background:linear-gradient(to right,transparent,rgba(232,130,26,0.5),transparent);}
+.hero-divider span{color:var(--saffron);font-size:1rem;}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;}
+.btn-primary{
+  padding:14px 36px;
+  background:linear-gradient(135deg,var(--saffron),var(--gold));
+  color:#fff;border:none;
+  font-family:'Hind',sans-serif;font-size:0.82rem;letter-spacing:2px;text-transform:uppercase;font-weight:600;
+  cursor:pointer;border-radius:3px;
+  box-shadow:0 6px 25px rgba(232,130,26,0.4);
+  transition:all 0.3s;
+  text-decoration:none;display:inline-flex;align-items:center;gap:8px;
+}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 10px 35px rgba(232,130,26,0.5);}
+.btn-outline{
+  padding:13px 32px;
+  border:1px solid rgba(232,130,26,0.5);
+  color:var(--saffron-glow);
+  background:rgba(232,130,26,0.08);
+  font-family:'Hind',sans-serif;font-size:0.82rem;letter-spacing:2px;text-transform:uppercase;
+  cursor:pointer;border-radius:3px;
+  transition:all 0.3s;
+  text-decoration:none;display:inline-flex;align-items:center;gap:8px;
+}
+.btn-outline:hover{background:rgba(232,130,26,0.2);border-color:var(--saffron);}
+.hero-badges{
+  display:flex;gap:20px;margin-top:36px;flex-wrap:wrap;
+}
+.hero-badge{
+  display:flex;align-items:center;gap:8px;
+  color:rgba(255,248,238,0.6);font-size:0.75rem;letter-spacing:1px;
+}
+.hero-badge-icon{font-size:1rem;}
+
+/* ══ HERO PRODUCT SHOWCASE ══ */
+.hero-showcase{
+  position:absolute;right:0;top:0;bottom:0;
+  width:45%;
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:0;overflow:hidden;
+  opacity:0.85;
+}
+.hero-img-slot{
+  display:flex;align-items:center;justify-content:center;
+  font-size:4rem;overflow:hidden;position:relative;
+}
+.hero-img-slot img{
+  width:100%;height:100%;object-fit:cover;
+  filter:brightness(0.7) saturate(1.2);
+  transition:transform 0.6s;
+}
+.hero-img-slot:hover img{transform:scale(1.05);}
+.hero-img-slot::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(to right,rgba(26,8,32,0.6),transparent);
+}
+.hero-img-slot:nth-child(even)::after{
+  background:linear-gradient(to left,rgba(26,8,32,0.3),transparent);
+}
+
+/* ══ SECTION COMMON ══ */
+.section-pad{padding:80px 40px;position:relative;z-index:1;}
+.section-header{text-align:center;margin-bottom:56px;}
+.section-header-tag{
+  font-size:0.68rem;letter-spacing:5px;text-transform:uppercase;
+  color:var(--saffron);margin-bottom:10px;
+  display:flex;align-items:center;justify-content:center;gap:10px;
+}
+.section-header-tag::before,.section-header-tag::after{content:'❋';color:var(--gold);}
+.section-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(2rem,3.5vw,2.8rem);
+  font-weight:700;color:var(--maroon);line-height:1.2;
+}
+.section-title em{font-style:italic;color:var(--saffron);}
+.section-divider{
+  display:flex;align-items:center;gap:12px;
+  margin:16px auto 0;max-width:300px;
+}
+.sdiv-line{flex:1;height:1px;background:linear-gradient(to right,transparent,var(--gold),transparent);}
+.sdiv-lotus{color:var(--gold);font-size:1rem;}
+
+/* ══ CATEGORIES ══ */
+#categories{
+  background:linear-gradient(135deg,#faf2e4,#fff3e0,#faf2e4);
+  border-top:3px solid;border-image:linear-gradient(90deg,var(--maroon),var(--saffron),var(--gold),var(--saffron),var(--maroon)) 1;
+  border-bottom:3px solid;border-image:linear-gradient(90deg,var(--maroon),var(--saffron),var(--gold),var(--saffron),var(--maroon)) 1;
+}
+.categories-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:20px;
+  max-width:1100px;margin:0 auto;
+}
+.cat-card{
+  border-radius:12px;overflow:hidden;
+  position:relative;cursor:pointer;
+  aspect-ratio:3/4;
+  box-shadow:0 8px 30px rgba(123,28,46,0.15);
+  transition:transform 0.4s,box-shadow 0.4s;
+  border:2px solid rgba(212,160,23,0.3);
+}
+.cat-card:hover{transform:translateY(-8px);box-shadow:0 20px 50px rgba(123,28,46,0.25);}
+.cat-card img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s;}
+.cat-card:hover img{transform:scale(1.06);}
+.cat-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(26,8,5,0.85) 0%,rgba(26,8,5,0.1) 60%,transparent 100%);
+  display:flex;flex-direction:column;align-items:center;justify-content:flex-end;
+  padding:20px;
+}
+.cat-name{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.3rem;font-weight:700;color:#fff;letter-spacing:1px;
+  text-shadow:0 2px 8px rgba(0,0,0,0.5);
+}
+.cat-count{font-size:0.68rem;letter-spacing:3px;color:var(--saffron-glow);text-transform:uppercase;margin-top:4px;}
+.cat-btn{
+  margin-top:10px;padding:6px 18px;
+  background:rgba(232,130,26,0.85);
+  color:#fff;font-size:0.68rem;letter-spacing:2px;text-transform:uppercase;
+  border:none;cursor:pointer;border-radius:2px;font-family:'Hind',sans-serif;font-weight:600;
+}
+
+/* ══ PRODUCTS ══ */
+#products{background:var(--white);}
+.filter-bar{
+  display:flex;gap:8px;justify-content:center;flex-wrap:wrap;
+  margin-bottom:40px;
+}
+.filter-btn{
+  padding:8px 20px;border:1.5px solid rgba(123,28,46,0.25);
+  background:transparent;color:var(--text);
+  font-family:'Hind',sans-serif;font-size:0.75rem;letter-spacing:2px;text-transform:uppercase;
+  cursor:pointer;border-radius:100px;transition:all 0.3s;font-weight:500;
+}
+.filter-btn.active,.filter-btn:hover{
+  background:var(--maroon);color:#fff;border-color:var(--maroon);
+}
+.products-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:24px;max-width:1200px;margin:0 auto;
+}
+.prod-card{
+  background:#fff;border-radius:12px;overflow:hidden;
+  border:1px solid rgba(212,160,23,0.2);
+  box-shadow:0 4px 20px rgba(123,28,46,0.08);
+  transition:transform 0.4s,box-shadow 0.4s;
+  position:relative;
+}
+.prod-card:hover{transform:translateY(-6px);box-shadow:0 16px 40px rgba(123,28,46,0.18);}
+.prod-badge{
+  position:absolute;top:14px;left:14px;z-index:2;
+  background:linear-gradient(135deg,var(--maroon),var(--maroon-light));
+  color:#fff;font-size:0.58rem;letter-spacing:2px;text-transform:uppercase;
+  padding:4px 10px;border-radius:2px;font-weight:700;
+}
+.prod-badge.new{background:linear-gradient(135deg,var(--purple),var(--purple-light));}
+.prod-wishlist{
+  position:absolute;top:14px;right:14px;z-index:2;
+  width:32px;height:32px;border-radius:50%;
+  background:rgba(255,255,255,0.9);border:1px solid rgba(212,160,23,0.3);
+  display:flex;align-items:center;justify-content:center;
+  cursor:pointer;font-size:0.9rem;transition:all 0.3s;
+  backdrop-filter:blur(4px);
+}
+.prod-wishlist:hover{background:var(--maroon);color:#fff;transform:scale(1.1);}
+.prod-img{
+  height:280px;overflow:hidden;position:relative;
+  background:linear-gradient(135deg,#f5e8d8,#ffe8c0);
+}
+.prod-img img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform 0.5s;
+}
+.prod-card:hover .prod-img img{transform:scale(1.07);}
+.prod-quick-view{
+  position:absolute;bottom:-40px;left:0;right:0;
+  background:rgba(123,28,46,0.92);
+  color:#fff;text-align:center;
+  padding:10px;font-size:0.7rem;letter-spacing:2px;text-transform:uppercase;font-weight:600;
+  transition:bottom 0.3s;cursor:pointer;backdrop-filter:blur(4px);
+}
+.prod-card:hover .prod-quick-view{bottom:0;}
+.prod-info{padding:16px;}
+.prod-category{font-size:0.62rem;letter-spacing:3px;text-transform:uppercase;color:var(--saffron);font-weight:600;margin-bottom:5px;}
+.prod-name{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.05rem;font-weight:700;color:var(--text);
+  margin-bottom:4px;line-height:1.3;
+}
+.prod-material{font-size:0.72rem;color:var(--text-light);margin-bottom:8px;}
+.prod-sizes{display:flex;gap:4px;margin-bottom:10px;flex-wrap:wrap;}
+.prod-size{
+  width:28px;height:28px;border:1px solid rgba(123,28,46,0.25);
+  display:flex;align-items:center;justify-content:center;
+  font-size:0.58rem;font-weight:600;color:var(--text-light);
+  border-radius:4px;cursor:pointer;transition:all 0.2s;
+}
+.prod-size:hover{border-color:var(--maroon);color:var(--maroon);}
+.prod-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px;}
+.prod-price{
+  display:flex;flex-direction:column;
+}
+.prod-price-main{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.2rem;font-weight:700;color:var(--maroon);
+}
+.prod-price-old{font-size:0.72rem;color:var(--text-light);text-decoration:line-through;}
+.prod-discount{font-size:0.6rem;color:#22a055;font-weight:600;}
+.prod-actions{display:flex;gap:6px;}
+.add-basket-btn{
+  padding:8px 12px;
+  background:linear-gradient(135deg,var(--maroon),var(--maroon-light));
+  color:#fff;border:none;border-radius:4px;
+  font-size:0.68rem;letter-spacing:1px;font-weight:600;cursor:pointer;
+  font-family:'Hind',sans-serif;
+  transition:all 0.2s;white-space:nowrap;
+  display:flex;align-items:center;gap:4px;
+}
+.add-basket-btn:hover{transform:scale(1.04);}
+.buy-now-btn{
+  padding:8px 12px;
+  background:linear-gradient(135deg,var(--saffron),var(--gold));
+  color:#fff;border:none;border-radius:4px;
+  font-size:0.68rem;letter-spacing:1px;font-weight:600;cursor:pointer;
+  font-family:'Hind',sans-serif;
+  transition:all 0.2s;white-space:nowrap;
+  display:flex;align-items:center;gap:4px;
+  text-decoration:none;
+}
+.buy-now-btn:hover{transform:scale(1.04);}
+
+/* ══ FEATURES STRIP ══ */
+.features-strip{
+  background:linear-gradient(135deg,var(--maroon),#5a0f20,var(--purple));
+  padding:50px 40px;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:20px;
+  position:relative;overflow:hidden;z-index:1;
+}
+.features-strip::before{
+  content:'';position:absolute;inset:0;
+  background:url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='20' cy='20' r='1' fill='rgba(255,255,255,0.05)'/%3E%3C/svg%3E");
+  pointer-events:none;
+}
+.feature-item{
+  text-align:center;padding:20px;
+  border-right:1px solid rgba(255,255,255,0.1);
+}
+.feature-item:last-child{border-right:none;}
+.feature-icon{font-size:2rem;margin-bottom:12px;display:block;}
+.feature-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1rem;font-weight:700;color:var(--saffron-glow);margin-bottom:4px;
+}
+.feature-desc{font-size:0.72rem;color:rgba(255,248,238,0.6);line-height:1.6;}
+
+/* ══ VRINDAVAN BANNER ══ */
+.vrindavan-banner{
+  background:linear-gradient(135deg,#1a0820,#2d0f35,#1a0820);
+  padding:70px 40px;
+  text-align:center;
+  position:relative;overflow:hidden;z-index:1;
+  border-top:2px solid rgba(232,130,26,0.3);
+  border-bottom:2px solid rgba(232,130,26,0.3);
+}
+.vb-radha{
+  position:absolute;left:60px;top:50%;transform:translateY(-50%);
+  font-size:5rem;opacity:0.12;
+  animation:floatDivine 5s ease-in-out infinite;
+}
+.vb-krishna{
+  position:absolute;right:60px;top:50%;transform:translateY(-50%);
+  font-size:5rem;opacity:0.12;
+  animation:floatDivine 5s ease-in-out infinite 1s;
+}
+@keyframes floatDivine{0%,100%{transform:translateY(-50%) translateY(0);}50%{transform:translateY(-50%) translateY(-12px);}}
+.vb-content{position:relative;z-index:2;}
+.vb-tag{font-size:0.65rem;letter-spacing:6px;text-transform:uppercase;color:var(--saffron-glow);margin-bottom:12px;}
+.vb-title{
+  font-family:'Yatra One',cursive;
+  font-size:clamp(1.8rem,3vw,2.8rem);color:var(--saffron-glow);
+  line-height:1.3;margin-bottom:12px;
+  text-shadow:0 0 30px rgba(232,130,26,0.4);
+}
+.vb-sub{color:rgba(255,248,238,0.6);font-size:0.9rem;line-height:1.8;max-width:550px;margin:0 auto 28px;}
+.vb-divider{display:flex;align-items:center;gap:12px;justify-content:center;margin:16px 0;}
+.vb-divider-line{width:80px;height:1px;background:linear-gradient(to right,transparent,rgba(232,130,26,0.5));}
+.vb-divider-symbol{color:var(--saffron);font-size:1.2rem;}
+
+/* ══ ORDER FORM ══ */
+#order{background:linear-gradient(135deg,#fff8ee,#faf2e4);}
+.order-wrap{
+  display:grid;grid-template-columns:1fr 1.2fr;
+  gap:60px;max-width:1100px;margin:0 auto;
+  align-items:start;
+}
+.order-info .section-header{text-align:left;}
+.order-info .section-header-tag{justify-content:flex-start;}
+.order-info .section-divider{margin:16px 0 0;}
+.order-contact-list{margin-top:32px;display:flex;flex-direction:column;gap:14px;}
+.oc-item{
+  display:flex;align-items:center;gap:14px;
+  padding:14px 18px;
+  background:#fff;border-radius:8px;
+  border:1px solid rgba(212,160,23,0.25);
+  box-shadow:0 2px 12px rgba(123,28,46,0.06);
+}
+.oc-icon{
+  width:40px;height:40px;border-radius:50%;
+  background:linear-gradient(135deg,var(--maroon),var(--maroon-light));
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.1rem;flex-shrink:0;color:#fff;
+}
+.oc-text{font-size:0.82rem;color:var(--text);font-weight:500;}
+.oc-text small{display:block;font-size:0.68rem;color:var(--text-light);font-weight:400;margin-bottom:2px;}
+.order-wa-btn{
+  display:flex;align-items:center;gap:12px;
+  margin-top:24px;padding:14px 28px;
+  background:linear-gradient(135deg,#128c7e,#25d366);
+  color:#fff;text-decoration:none;border-radius:6px;
+  font-size:0.82rem;letter-spacing:1px;font-weight:600;
+  width:fit-content;
+  box-shadow:0 4px 20px rgba(37,211,102,0.35);
+  transition:transform 0.2s,box-shadow 0.2s;
+}
+.order-wa-btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(37,211,102,0.45);}
+.order-form-card{
+  background:#fff;border-radius:16px;padding:40px;
+  box-shadow:0 12px 50px rgba(123,28,46,0.12);
+  border:1px solid rgba(212,160,23,0.25);
+  position:relative;overflow:hidden;
+}
+.order-form-card::before{
+  content:'';position:absolute;top:-30px;right:-30px;
+  width:120px;height:120px;
+  background:radial-gradient(circle,rgba(232,130,26,0.1) 0%,transparent 70%);
+  border-radius:50%;pointer-events:none;
+}
+.form-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.5rem;font-weight:700;color:var(--maroon);
+  margin-bottom:6px;
+}
+.form-subtitle{font-size:0.78rem;color:var(--text-light);margin-bottom:24px;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.form-group{display:flex;flex-direction:column;gap:6px;margin-bottom:14px;}
+.form-label{font-size:0.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--text-light);font-weight:600;}
+.form-input,.form-select,.form-textarea{
+  padding:12px 16px;
+  border:1.5px solid rgba(123,28,46,0.2);
+  border-radius:6px;
+  background:#fdfaf6;
+  color:var(--text);
+  font-family:'Hind',sans-serif;font-size:0.88rem;
+  outline:none;transition:border-color 0.3s,box-shadow 0.3s;
+}
+.form-input:focus,.form-select:focus,.form-textarea:focus{
+  border-color:var(--saffron);
+  box-shadow:0 0 0 3px rgba(232,130,26,0.12);
+}
+.form-textarea{height:100px;resize:none;}
+.form-select{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%237a4a2a' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;}
+.form-select option{background:#fff;color:var(--text);}
+.form-submit{
+  width:100%;padding:16px;
+  background:linear-gradient(135deg,var(--maroon),var(--maroon-light),var(--saffron));
+  background-size:200%;
+  color:#fff;border:none;border-radius:8px;
+  font-family:'Hind',sans-serif;font-size:0.85rem;letter-spacing:3px;text-transform:uppercase;font-weight:700;
+  cursor:pointer;margin-top:8px;
+  transition:background-position 0.4s,transform 0.2s,box-shadow 0.2s;
+  box-shadow:0 6px 25px rgba(123,28,46,0.3);
+}
+.form-submit:hover{background-position:right;transform:translateY(-2px);box-shadow:0 10px 35px rgba(123,28,46,0.4);}
+.form-note{font-size:0.65rem;color:var(--text-light);text-align:center;margin-top:10px;letter-spacing:1px;}
+#form-success{
+  display:none;background:linear-gradient(135deg,rgba(34,160,85,0.1),rgba(34,160,85,0.15));
+  border:1px solid rgba(34,160,85,0.4);border-radius:8px;
+  padding:16px 20px;color:#22a055;font-size:0.85rem;font-weight:500;
+  margin-bottom:16px;text-align:center;
+}
+#form-error{
+  display:none;background:rgba(200,50,50,0.1);
+  border:1px solid rgba(200,50,50,0.3);border-radius:8px;
+  padding:16px 20px;color:#c83232;font-size:0.82rem;
+  margin-bottom:16px;text-align:center;
+}
+
+/* ══ REVIEWS ══ */
+#reviews{background:linear-gradient(135deg,#fdf5e8,#fff8ee);}
+.reviews-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
+  gap:20px;max-width:1100px;margin:0 auto;
+}
+.review-card{
+  background:#fff;border-radius:12px;padding:28px;
+  border:1px solid rgba(212,160,23,0.2);
+  box-shadow:0 4px 20px rgba(123,28,46,0.07);
+  position:relative;
+  transition:transform 0.3s,box-shadow 0.3s;
+}
+.review-card:hover{transform:translateY(-4px);box-shadow:0 12px 35px rgba(123,28,46,0.14);}
+.review-card::before{
+  content:'"';
+  font-family:'Cormorant Garamond',serif;
+  font-size:5rem;line-height:0.8;
+  color:rgba(232,130,26,0.12);
+  position:absolute;top:12px;left:16px;
+}
+.review-stars{color:var(--saffron);font-size:0.85rem;margin-bottom:10px;}
+.review-text{font-size:0.85rem;color:var(--text);line-height:1.8;position:relative;z-index:1;}
+.review-author{margin-top:18px;display:flex;align-items:center;gap:12px;}
+.review-avatar{
+  width:42px;height:42px;border-radius:50%;
+  background:linear-gradient(135deg,var(--maroon),var(--saffron));
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:700;color:#fff;
+  flex-shrink:0;
+}
+.review-name{font-weight:600;font-size:0.85rem;color:var(--text);}
+.review-city{font-size:0.68rem;color:var(--saffron);letter-spacing:1px;text-transform:uppercase;}
+.review-verified{font-size:0.62rem;color:#22a055;margin-top:2px;}
+.review-product{
+  margin-top:12px;padding:6px 10px;
+  background:rgba(232,130,26,0.07);border-radius:4px;
+  font-size:0.65rem;letter-spacing:1px;color:var(--saffron);text-transform:uppercase;font-weight:600;
+}
+
+/* ══ INSTAGRAM BANNER ══ */
+.instagram-strip{
+  background:linear-gradient(135deg,#833ab4,#fd1d1d,#f77737,#fcb045);
+  padding:60px 40px;text-align:center;
+  position:relative;z-index:1;
+}
+.ig-title{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:#fff;margin-bottom:8px;}
+.ig-sub{color:rgba(255,255,255,0.8);font-size:0.85rem;margin-bottom:28px;}
+.ig-handle-btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:13px 32px;background:rgba(255,255,255,0.15);
+  border:2px solid rgba(255,255,255,0.4);color:#fff;
+  font-size:0.82rem;letter-spacing:2px;font-weight:600;
+  border-radius:100px;text-decoration:none;
+  backdrop-filter:blur(4px);transition:all 0.3s;
+}
+.ig-handle-btn:hover{background:rgba(255,255,255,0.25);}
+
+/* ══ FOOTER ══ */
+footer{
+  background:linear-gradient(135deg,#150810,#1a0820,#150810);
+  color:rgba(255,248,238,0.8);
+  padding:60px 40px 30px;
+  position:relative;z-index:1;
+}
+.footer-top{
+  display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;
+  gap:40px;margin-bottom:48px;
+}
+.footer-brand-name{
+  font-family:'Yatra One',cursive;
+  font-size:1.4rem;color:var(--saffron);
+  margin-bottom:8px;
+}
+.footer-brand-sub{font-size:0.65rem;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);margin-bottom:16px;}
+.footer-desc{font-size:0.8rem;line-height:1.8;color:rgba(255,248,238,0.55);max-width:260px;}
+.footer-social{display:flex;gap:10px;margin-top:20px;}
+.footer-social a{
+  width:38px;height:38px;border-radius:50%;
+  border:1px solid rgba(232,130,26,0.3);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--saffron-glow);font-size:0.9rem;text-decoration:none;
+  transition:all 0.3s;
+}
+.footer-social a:hover{background:var(--saffron);border-color:var(--saffron);color:#fff;}
+.footer-col h4{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1rem;font-weight:700;color:var(--saffron-glow);
+  margin-bottom:18px;letter-spacing:1px;
+  display:flex;align-items:center;gap:6px;
+}
+.footer-col h4::after{content:'';flex:1;height:1px;background:rgba(232,130,26,0.2);}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:8px;}
+.footer-col ul li a{color:rgba(255,248,238,0.55);text-decoration:none;font-size:0.78rem;transition:color 0.3s;}
+.footer-col ul li a:hover{color:var(--saffron-glow);}
+.footer-wa-link{
+  display:flex;align-items:center;gap:10px;
+  background:rgba(37,211,102,0.1);border:1px solid rgba(37,211,102,0.3);
+  border-radius:8px;padding:12px 16px;
+  color:#25d366;text-decoration:none;font-size:0.8rem;font-weight:600;
+  margin-top:6px;transition:all 0.3s;
+}
+.footer-wa-link:hover{background:rgba(37,211,102,0.2);}
+.footer-bottom{
+  border-top:1px solid rgba(232,130,26,0.15);
+  padding-top:24px;
+  display:flex;justify-content:space-between;align-items:center;
+  flex-wrap:wrap;gap:12px;
+}
+.footer-copy{font-size:0.7rem;color:rgba(255,248,238,0.35);letter-spacing:1px;}
+.footer-love{font-size:0.7rem;color:rgba(255,248,238,0.35);}
+.footer-love span{color:var(--saffron);}
+
+/* ══ BASKET DRAWER ══ */
+.basket-overlay{
+  position:fixed;inset:0;background:rgba(0,0,0,0.5);
+  z-index:1000;opacity:0;pointer-events:none;transition:opacity 0.3s;
+  backdrop-filter:blur(4px);
+}
+.basket-overlay.open{opacity:1;pointer-events:all;}
+.basket-drawer{
+  position:fixed;right:-420px;top:0;bottom:0;
+  width:420px;background:var(--white);
+  z-index:1001;
+  transition:right 0.4s cubic-bezier(0.16,1,0.3,1);
+  display:flex;flex-direction:column;
+  box-shadow:-10px 0 40px rgba(0,0,0,0.2);
+}
+.basket-overlay.open .basket-drawer{right:0;}
+.basket-header{
+  padding:22px 24px;
+  background:linear-gradient(135deg,var(--maroon),var(--maroon-light));
+  color:#fff;
+  display:flex;justify-content:space-between;align-items:center;
+}
+.basket-header h3{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.3rem;font-weight:700;
+}
+.basket-close{
+  background:rgba(255,255,255,0.15);border:none;color:#fff;
+  width:32px;height:32px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.1rem;cursor:pointer;transition:background 0.2s;
+}
+.basket-close:hover{background:rgba(255,255,255,0.25);}
+.basket-items{flex:1;overflow-y:auto;padding:16px;}
+.basket-empty{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  height:100%;color:var(--text-light);text-align:center;gap:12px;
+}
+.basket-empty-icon{font-size:3rem;opacity:0.4;}
+.basket-item{
+  display:flex;gap:14px;align-items:center;
+  padding:14px;background:#fff;border-radius:10px;
+  border:1px solid rgba(212,160,23,0.2);margin-bottom:10px;
+  box-shadow:0 2px 8px rgba(123,28,46,0.06);
+}
+.basket-item-img{
+  width:70px;height:80px;border-radius:6px;
+  object-fit:cover;flex-shrink:0;
+  background:linear-gradient(135deg,#f5e8d8,#ffe8c0);
+  display:flex;align-items:center;justify-content:center;font-size:1.8rem;
+}
+.basket-item-img img{width:100%;height:100%;object-fit:cover;border-radius:6px;}
+.basket-item-info{flex:1;}
+.basket-item-name{font-family:'Cormorant Garamond',serif;font-size:0.95rem;font-weight:700;color:var(--text);margin-bottom:4px;}
+.basket-item-variant{font-size:0.68rem;color:var(--text-light);margin-bottom:6px;}
+.basket-item-price{font-size:0.9rem;font-weight:700;color:var(--maroon);}
+.basket-item-qty{display:flex;align-items:center;gap:8px;margin-top:6px;}
+.qty-btn{
+  width:26px;height:26px;border-radius:50%;border:1px solid rgba(123,28,46,0.3);
+  background:none;cursor:pointer;font-size:0.9rem;
+  display:flex;align-items:center;justify-content:center;color:var(--maroon);
+  transition:all 0.2s;font-weight:700;
+}
+.qty-btn:hover{background:var(--maroon);color:#fff;}
+.qty-val{font-size:0.85rem;font-weight:600;min-width:20px;text-align:center;}
+.basket-remove{
+  background:none;border:none;color:var(--text-light);
+  cursor:pointer;font-size:1rem;padding:4px;transition:color 0.2s;
+}
+.basket-remove:hover{color:#c83232;}
+.basket-footer{
+  padding:20px 24px;
+  border-top:1px solid rgba(212,160,23,0.2);
+  background:#fff;
+}
+.basket-total{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;}
+.basket-total-label{font-size:0.8rem;letter-spacing:2px;text-transform:uppercase;color:var(--text-light);font-weight:600;}
+.basket-total-price{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;color:var(--maroon);}
+.basket-wa-btn{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  width:100%;padding:14px;
+  background:linear-gradient(135deg,#128c7e,#25d366);
+  color:#fff;border:none;border-radius:8px;
+  font-family:'Hind',sans-serif;font-size:0.82rem;letter-spacing:2px;text-transform:uppercase;font-weight:700;
+  cursor:pointer;text-decoration:none;
+  box-shadow:0 4px 20px rgba(37,211,102,0.3);
+  transition:transform 0.2s,box-shadow 0.2s;
+}
+.basket-wa-btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(37,211,102,0.4);}
+
+/* ══ FLOATING WHATSAPP ══ */
+.wa-float{
+  position:fixed;bottom:28px;right:28px;z-index:999;
+  width:62px;height:62px;border-radius:50%;
+  background:linear-gradient(135deg,#128c7e,#25d366);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 20px rgba(37,211,102,0.4);
+  text-decoration:none;
+  animation:waPulse 2.5s ease-in-out infinite;
+  transition:transform 0.3s;
+}
+.wa-float:hover{animation:none;transform:scale(1.12);}
+@keyframes waPulse{
+  0%,100%{box-shadow:0 4px 20px rgba(37,211,102,0.4),0 0 0 0 rgba(37,211,102,0.3);}
+  50%{box-shadow:0 4px 20px rgba(37,211,102,0.4),0 0 0 16px rgba(37,211,102,0);}
+}
+.wa-float svg{width:32px;height:32px;}
+.wa-tooltip{
+  position:absolute;right:74px;top:50%;transform:translateY(-50%);
+  background:#1a1208;color:#fff;
+  padding:7px 14px;border-radius:6px;font-size:0.72rem;
+  white-space:nowrap;opacity:0;pointer-events:none;transition:opacity 0.3s;
+  border:1px solid rgba(37,211,102,0.3);
+}
+.wa-float:hover .wa-tooltip{opacity:1;}
+
+/* ══ MOBILE NAV ══ */
+.mobile-menu{
+  display:none;position:fixed;inset:0;
+  background:rgba(26,8,5,0.97);z-index:140;
+  flex-direction:column;align-items:center;justify-content:center;gap:28px;
+  opacity:0;pointer-events:none;transition:opacity 0.3s;
+}
+.mobile-menu.open{display:flex;opacity:1;pointer-events:all;}
+.mobile-menu a{
+  font-family:'Cormorant Garamond',serif;
+  font-size:2rem;font-weight:700;color:var(--cream);
+  text-decoration:none;transition:color 0.2s;
+}
+.mobile-menu a:hover{color:var(--saffron);}
+.mobile-close{
+  position:absolute;top:24px;right:24px;
+  background:none;border:none;color:var(--saffron);
+  font-size:2rem;cursor:pointer;
+}
+
+/* ══ SCROLL REVEAL ══ */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 0.7s,transform 0.7s;}
+.reveal.visible{opacity:1;transform:none;}
+.reveal-d1{transition-delay:0.1s;}
+.reveal-d2{transition-delay:0.2s;}
+.reveal-d3{transition-delay:0.3s;}
+
+/* ══ RESPONSIVE ══ */
+@media(max-width:1024px){
+  .footer-top{grid-template-columns:1fr 1fr;}
+  .features-strip{grid-template-columns:1fr 1fr;}
+  .feature-item:nth-child(2){border-right:none;}
+  .categories-grid{grid-template-columns:repeat(2,1fr);}
+  .order-wrap{grid-template-columns:1fr;gap:30px;}
+  .hero-showcase{display:none;}
+  .hero-content{padding:80px 40px;}
+}
+@media(max-width:768px){
+  nav{padding:0 20px;}
+  .nav-links{display:none;}
+  .hamburger{display:flex;}
+  .hero-content{padding:60px 24px;}
+  .section-pad{padding:56px 20px;}
+  .features-strip{grid-template-columns:1fr 1fr;padding:36px 20px;}
+  .footer-top{grid-template-columns:1fr;}
+  .footer-bottom{flex-direction:column;text-align:center;}
+  .basket-drawer{width:100%;}
+  .form-row{grid-template-columns:1fr;}
+  .prod-actions{flex-direction:column;}
+  .products-grid{grid-template-columns:repeat(2,1fr);gap:14px;}
+  .prod-img{height:200px;}
+  .categories-grid{grid-template-columns:repeat(2,1fr);}
+  .reviews-grid{grid-template-columns:1fr;}
+  .vb-radha,.vb-krishna{display:none;}
+}
+@media(max-width:480px){
+  .products-grid{grid-template-columns:1fr;}
+  .categories-grid{grid-template-columns:1fr 1fr;}
+  .hero-badges{display:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/919557689733?text=Jai%20Shri%20Radhe!%20I%20found%20B%20Wholesale%20Cloth%20House%20and%20want%20to%20enquire%20about%20your%20Kurtis%20and%20Suits." target="_blank" class="wa-float" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.445h.006c6.585 0 11.946-5.336 11.949-11.896.002-3.176-1.24-6.165-3.48-8.448zM12.045 21.785h-.004c-1.774 0-3.513-.474-5.031-1.37l-.361-.214-3.741.977.998-3.645-.235-.374c-.99-1.574-1.512-3.393-1.511-5.26C2.163 6.484 6.67 2 12.048 2c2.605.001 5.051 1.012 6.891 2.848 1.84 1.837 2.853 4.28 2.852 6.879-.003 5.368-4.51 9.851-9.746 9.058zM17.472 14.382c-.297-.148-1.758-.868-2.031-.967-.272-.099-.47-.148-.669.148-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.148-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.149-.172.198-.296.297-.495.1-.198.05-.372-.025-.521-.074-.148-.668-1.612-.916-2.207-.241-.58-.486-.501-.668-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.273.297-1.04 1.016-1.04 2.479 0 1.463 1.065 2.876 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+  </svg>
+  <span class="wa-tooltip">Chat on WhatsApp</span>
+</a>
+
+<!-- BASKET OVERLAY & DRAWER -->
+<div class="basket-overlay" id="basketOverlay" onclick="closeBasket(event)">
+  <div class="basket-drawer">
+    <div class="basket-header">
+      <h3>🛒 Your Basket</h3>
+      <button class="basket-close" onclick="toggleBasket()">✕</button>
+    </div>
+    <div class="basket-items" id="basketItems">
+      <div class="basket-empty" id="basketEmpty">
+        <span class="basket-empty-icon">🛍️</span>
+        <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--text);">Your basket is empty</p>
+        <p style="font-size:0.78rem;">Add beautiful kurtis & suits to your basket</p>
+      </div>
+    </div>
+    <div class="basket-footer">
+      <div class="basket-total">
+        <span class="basket-total-label">Total</span>
+        <span class="basket-total-price" id="basketTotal">₹0</span>
+      </div>
+      <a href="#" class="basket-wa-btn" id="basketWaBtn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.445h.006c6.585 0 11.946-5.336 11.949-11.896.002-3.176-1.24-6.165-3.48-8.448zM12.045 21.785h-.004c-1.774 0-3.513-.474-5.031-1.37l-.361-.214-3.741.977.998-3.645-.235-.374c-.99-1.574-1.512-3.393-1.511-5.26C2.163 6.484 6.67 2 12.048 2c2.605.001 5.051 1.012 6.891 2.848 1.84 1.837 2.853 4.28 2.852 6.879-.003 5.368-4.51 9.851-9.746 9.058zM17.472 14.382c-.297-.148-1.758-.868-2.031-.967-.272-.099-.47-.148-.669.148-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.148-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.149-.172.198-.296.297-.495.1-.198.05-.372-.025-.521-.074-.148-.668-1.612-.916-2.207-.241-.58-.486-.501-.668-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.273.297-1.04 1.016-1.04 2.479 0 1.463 1.065 2.876 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+        Order via WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="closeMobileMenu()">✕</button>
+  <a href="#" onclick="closeMobileMenu()">🏠 Home</a>
+  <a href="#categories" onclick="closeMobileMenu()">✨ Collections</a>
+  <a href="#products" onclick="closeMobileMenu()">👗 Products</a>
+  <a href="#order" onclick="closeMobileMenu()">📋 Order</a>
+  <a href="#reviews" onclick="closeMobileMenu()">⭐ Reviews</a>
+  <a href="https://wa.me/919557689733" target="_blank">💬 WhatsApp</a>
+</div>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announce-bar">
+  🌸 Jai Shri Radhe! <span>•</span> Free Delivery on orders above ₹999 <span>•</span> Premium Quality Kurtis & Suits <span>•</span> WhatsApp: 9557689733 <span>•</span> 🌸
+</div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-brand">
+    <div style="display:flex;align-items:center;">
+      <span class="nav-om">ॐ</span>
+      <div>
+        <div class="nav-brand-main">B Wholesale Cloth House</div>
+        <div class="nav-brand-sub">Vrindavan · Divine Kurtis & Suits</div>
+      </div>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#categories">Collections</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#order">Order</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#order">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="basket-btn" onclick="toggleBasket()">
+      🛒 Basket
+      <span class="basket-count" id="basketCountNav">0</span>
+    </button>
+    <div class="hamburger" onclick="openMobileMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-mandala"></div>
+  <div class="hero-glow"></div>
+
+  <div class="hero-content">
+    <span class="hero-om">🪷 ॐ श्री राधे</span>
+    <div class="hero-tag">Divine Collection 2025</div>
+    <h1 class="hero-title">
+      Premium Kurtis<br>&amp; <em>Suits</em><br>for Every Occasion
+    </h1>
+    <p class="hero-sub">Handpicked fabrics, divine designs inspired by the essence of Vrindavan. Wear tradition with elegance.</p>
+    <div class="hero-divider">
+      <div class="hero-divider-line"></div>
+      <span>🌸</span>
+      <div class="hero-divider-line"></div>
+    </div>
+    <div class="hero-btns">
+      <a href="#products" class="btn-primary">🛍️ Shop Now</a>
+      <a href="https://wa.me/919557689733?text=Jai%20Shri%20Radhe!%20I%20want%20to%20enquire%20about%20kurtis%20and%20suits." target="_blank" class="btn-outline">💬 WhatsApp Us</a>
+    </div>
+    <div class="hero-badges">
+      <div class="hero-badge"><span class="hero-badge-icon">✅</span> 100% Original</div>
+      <div class="hero-badge"><span class="hero-badge-icon">🚚</span> Fast Delivery</div>
+      <div class="hero-badge"><span class="hero-badge-icon">🔄</span> Easy Returns</div>
+      <div class="hero-badge"><span class="hero-badge-icon">⭐</span> 500+ Happy Customers</div>
+    </div>
+  </div>
+
+  <!-- Hero image grid -->
+  <div class="hero-showcase">
+    <div class="hero-img-slot">
+      <img src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=400&q=80" alt="Kurti 1">
+    </div>
+    <div class="hero-img-slot">
+      <img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=400&q=80" alt="Kurti 2">
+    </div>
+    <div class="hero-img-slot">
+      <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&q=80" alt="Suit 1">
+    </div>
+    <div class="hero-img-slot">
+      <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=400&q=80" alt="Suit 2">
+    </div>
+  </div>
+</section>
+
+<!-- ══ CATEGORIES ══ -->
+<section id="categories" class="section-pad">
+  <div class="section-header reveal">
+    <div class="section-header-tag">Browse By Style</div>
+    <h2 class="section-title">Our <em>Collections</em></h2>
+    <div class="section-divider">
+      <div class="sdiv-line"></div>
+      <span class="sdiv-lotus">🪷</span>
+      <div class="sdiv-line"></div>
+    </div>
+  </div>
+  <div class="categories-grid">
+    <div class="cat-card reveal">
+      <img src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=500&q=80" alt="Printed Kurtis">
+      <div class="cat-overlay">
+        <div class="cat-name">Printed Kurtis</div>
+        <div class="cat-count">48 Designs</div>
+        <button class="cat-btn" onclick="filterProducts('kurti')">Explore →</button>
+      </div>
+    </div>
+    <div class="cat-card reveal reveal-d1">
+      <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=500&q=80" alt="Anarkali Suits">
+      <div class="cat-overlay">
+        <div class="cat-name">Anarkali Suits</div>
+        <div class="cat-count">36 Designs</div>
+        <button class="cat-btn" onclick="filterProducts('suit')">Explore →</button>
+      </div>
+    </div>
+    <div class="cat-card reveal reveal-d2">
+      <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=500&q=80" alt="Ethnic Sets">
+      <div class="cat-overlay">
+        <div class="cat-name">Ethnic Sets</div>
+        <div class="cat-count">29 Designs</div>
+        <button class="cat-btn" onclick="filterProducts('suit')">Explore →</button>
+      </div>
+    </div>
+    <div class="cat-card reveal reveal-d3">
+      <img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=500&q=80" alt="Salwar Kameez">
+      <div class="cat-overlay">
+        <div class="cat-name">Salwar Kameez</div>
+        <div class="cat-count">52 Designs</div>
+        <button class="cat-btn" onclick="filterProducts('all')">Explore →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FEATURES ══ -->
+<div class="features-strip">
+  <div class="feature-item reveal">
+    <span class="feature-icon">🚚</span>
+    <div class="feature-title">Free Delivery</div>
+    <div class="feature-desc">Free shipping on all orders above ₹999 across India</div>
+  </div>
+  <div class="feature-item reveal reveal-d1">
+    <span class="feature-icon">💎</span>
+    <div class="feature-title">Premium Quality</div>
+    <div class="feature-desc">Handpicked fabrics — Cotton, Chiffon, Georgette & more</div>
+  </div>
+  <div class="feature-item reveal reveal-d2">
+    <span class="feature-icon">🔄</span>
+    <div class="feature-title">Easy Returns</div>
+    <div class="feature-desc">7-day hassle-free return and exchange policy</div>
+  </div>
+  <div class="feature-item reveal reveal-d3">
+    <span class="feature-icon">💬</span>
+    <div class="feature-title">WhatsApp Support</div>
+    <div class="feature-desc">Instant help on +91 9557689733 — we respond fast</div>
+  </div>
+</div>
+
+<!-- ══ PRODUCTS ══ -->
+<section id="products" class="section-pad">
+  <div class="section-header reveal">
+    <div class="section-header-tag">Fresh Arrivals</div>
+    <h2 class="section-title">Kurtis &amp; <em>Suits</em></h2>
+    <div class="section-divider">
+      <div class="sdiv-line"></div>
+      <span class="sdiv-lotus">🌺</span>
+      <div class="sdiv-line"></div>
+    </div>
+  </div>
+  <div class="filter-bar">
+    <button class="filter-btn active" onclick="filterProducts('all',this)">All</button>
+    <button class="filter-btn" onclick="filterProducts('kurti',this)">Kurtis</button>
+    <button class="filter-btn" onclick="filterProducts('suit',this)">Suits</button>
+    <button class="filter-btn" onclick="filterProducts('anarkali',this)">Anarkali</button>
+    <button class="filter-btn" onclick="filterProducts('cotton',this)">Cotton</button>
+  </div>
+  <div class="products-grid" id="productsGrid"></div>
+</section>
+
+<!-- ══ VRINDAVAN BANNER ══ -->
+<div class="vrindavan-banner">
+  <div class="vb-radha">🪷</div>
+  <div class="vb-krishna">🦚</div>
+  <div class="vb-content reveal">
+    <div class="vb-tag">✦ Jai Shri Radhe Radhe ✦</div>
+    <div class="vb-title">राधे राधे<br>Bless Your Wardrobe with Divine Grace</div>
+    <div class="vb-divider">
+      <div class="vb-divider-line"></div>
+      <span class="vb-divider-symbol">🌸</span>
+      <div class="vb-divider-line"></div>
+    </div>
+    <p class="vb-sub">Every piece in our collection carries the divine blessing of Vrindavan. Wear the sacred, feel the divine. Our kurtis and suits are designed for the modern Indian woman who honors her roots.</p>
+    <a href="#products" class="btn-primary" style="margin:0 auto;width:fit-content;">🛍️ Shop the Collection</a>
+  </div>
+</div>
+
+<!-- ══ ORDER FORM ══ -->
+<section id="order" class="section-pad">
+  <div class="order-wrap">
+    <div class="order-info">
+      <div class="section-header" style="text-align:left;">
+        <div class="section-header-tag" style="justify-content:flex-start;">Place Your Order</div>
+        <h2 class="section-title">Get in <em>Touch</em></h2>
+        <div class="section-divider" style="margin:16px 0 0;max-width:200px;">
+          <div class="sdiv-line"></div>
+          <span class="sdiv-lotus">🌸</span>
+          <div class="sdiv-line"></div>
+        </div>
+      </div>
+      <p style="margin-top:16px;font-size:0.88rem;color:var(--text-light);line-height:1.8;">Fill the form and we'll contact you, or directly WhatsApp us for the fastest response. We ship all across India!</p>
+
+      <div class="order-contact-list reveal">
+        <div class="oc-item">
+          <div class="oc-icon">💬</div>
+          <div class="oc-text">
+            <small>WhatsApp / Call</small>
+            +91 9557689733
+          </div>
+        </div>
+        <div class="oc-item">
+          <div class="oc-icon">📍</div>
+          <div class="oc-text">
+            <small>Location</small>
+            Vrindavan, Uttar Pradesh, India
+          </div>
+        </div>
+        <div class="oc-item">
+          <div class="oc-icon">🕐</div>
+          <div class="oc-text">
+            <small>Working Hours</small>
+            Mon–Sat: 9:00 AM – 8:00 PM
+          </div>
+        </div>
+      </div>
+
+      <a href="https://wa.me/919557689733?text=Jai%20Shri%20Radhe!%20I%20want%20to%20order%20from%20B%20Wholesale%20Cloth%20House." target="_blank" class="order-wa-btn reveal" style="margin-top:24px;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.445h.006c6.585 0 11.946-5.336 11.949-11.896.002-3.176-1.24-6.165-3.48-8.448zM12.045 21.785h-.004c-1.774 0-3.513-.474-5.031-1.37l-.361-.214-3.741.977.998-3.645-.235-.374c-.99-1.574-1.512-3.393-1.511-5.26C2.163 6.484 6.67 2 12.048 2c2.605.001 5.051 1.012 6.891 2.848 1.84 1.837 2.853 4.28 2.852 6.879-.003 5.368-4.51 9.851-9.746 9.058zM17.472 14.382c-.297-.148-1.758-.868-2.031-.967-.272-.099-.47-.148-.669.148-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.148-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.149-.172.198-.296.297-.495.1-.198.05-.372-.025-.521-.074-.148-.668-1.612-.916-2.207-.241-.58-.486-.501-.668-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.273.297-1.04 1.016-1.04 2.479 0 1.463 1.065 2.876 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+        WhatsApp Order Now
+      </a>
+
+      <!-- Social Media -->
+      <div style="margin-top:32px;">
+        <p style="font-size:0.7rem;letter-spacing:3px;text-transform:uppercase;color:var(--text-light);margin-bottom:14px;font-weight:600;">Follow Us</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <a href="https://instagram.com" target="_blank" style="display:flex;align-items:center;gap:8px;padding:10px 18px;background:linear-gradient(135deg,#833ab4,#fd1d1d,#f77737);color:#fff;text-decoration:none;border-radius:6px;font-size:0.75rem;letter-spacing:1px;font-weight:600;">
+            📸 Instagram
+          </a>
+          <a href="https://facebook.com" target="_blank" style="display:flex;align-items:center;gap:8px;padding:10px 18px;background:#1877f2;color:#fff;text-decoration:none;border-radius:6px;font-size:0.75rem;letter-spacing:1px;font-weight:600;">
+            👍 Facebook
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ORDER FORM CARD -->
+    <div class="order-form-card reveal">
+      <div id="form-success">✅ Jai Shri Radhe! Your order enquiry has been sent. We'll contact you soon on WhatsApp!</div>
+      <div id="form-error">❌ Oops! Something went wrong. Please WhatsApp us directly at 9557689733</div>
+
+      <div class="form-title">Place Your Order</div>
+      <div class="form-subtitle">Fill below and we'll reach out within 2 hours 🙏</div>
+
+      <form id="orderForm" action="https://formspree.io/f/xbdwpbdp" method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Full Name *</label>
+            <input class="form-input" type="text" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Mobile Number *</label>
+            <input class="form-input" type="tel" name="phone" placeholder="+91 XXXXXXXXXX" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <input class="form-input" type="email" name="email" placeholder="your@email.com">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Delivery Address *</label>
+          <textarea class="form-textarea" name="address" placeholder="House/Flat no., Street, City, State, Pincode" required style="height:80px;"></textarea>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Product Type *</label>
+            <select class="form-input form-select" name="product_type" required>
+              <option value="" disabled selected>Select...</option>
+              <option value="Kurti">Kurti</option>
+              <option value="Suit">Suit (3-Piece)</option>
+              <option value="Anarkali Suit">Anarkali Suit</option>
+              <option value="Salwar Kameez">Salwar Kameez</option>
+              <option value="Ethnic Set">Ethnic Set</option>
+              <option value="Both Kurti & Suit">Both Kurti & Suit</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Size</label>
+            <select class="form-input form-select" name="size">
+              <option value="" disabled selected>Select size...</option>
+              <option>XS (32)</option>
+              <option>S (34)</option>
+              <option>M (36)</option>
+              <option>L (38)</option>
+              <option>XL (40)</option>
+              <option>XXL (42)</option>
+              <option>3XL (44)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Special Requirements / Product Name</label>
+          <textarea class="form-textarea" name="message" placeholder="Any colour preference, design details, quantity or specific product name..."></textarea>
+        </div>
+        <button type="submit" class="form-submit" id="submitBtn">
+          🙏 Send Order Enquiry
+        </button>
+        <p class="form-note">Your enquiry goes directly to our team. We'll reply on WhatsApp within 2 hours.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ══ REVIEWS ══ -->
+<section id="reviews" class="section-pad">
+  <div class="section-header reveal">
+    <div class="section-header-tag">Customer Love</div>
+    <h2 class="section-title">What <em>Customers Say</em></h2>
+    <div class="section-divider">
+      <div class="sdiv-line"></div>
+      <span class="sdiv-lotus">💖</span>
+      <div class="sdiv-line"></div>
+    </div>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card reveal">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">Bahut sundar kurti mili! Quality ekdum badhiya hai. Fabric soft hai aur stitching perfect. Delivery bhi 2 din mein aa gayi. Zaroor doosri bar order karungi!</p>
+      <div class="review-author">
+        <div class="review-avatar">P</div>
+        <div>
+          <div class="review-name">Priya Sharma</div>
+          <div class="review-city">Mathura, UP</div>
+          <div class="review-verified">✅ Verified Purchase</div>
+        </div>
+      </div>
+      <div class="review-product">Printed Cotton Kurti</div>
+    </div>
+    <div class="review-card reveal reveal-d1">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">Maine anarkali suit liya tha festival ke liye — bilkul waisi mili jaise photo mein thi. Color bhi same tha. Packing bhi acchi thi. WhatsApp pe response bahut fast tha!</p>
+      <div class="review-author">
+        <div class="review-avatar">S</div>
+        <div>
+          <div class="review-name">Sunita Devi</div>
+          <div class="review-city">Vrindavan, UP</div>
+          <div class="review-verified">✅ Verified Purchase</div>
+        </div>
+      </div>
+      <div class="review-product">Anarkali Suit Set</div>
+    </div>
+    <div class="review-card reveal reveal-d2">
+      <div class="review-stars">★★★★☆</div>
+      <p class="review-text">Very happy with B Wholesale Cloth House! Ordered 5 kurtis for my boutique and all were perfect quality. Wholesale price pe best quality milti hai yahaan. Highly recommend!</p>
+      <div class="review-author">
+        <div class="review-avatar">R</div>
+        <div>
+          <div class="review-name">Rekha Gupta</div>
+          <div class="review-city">Delhi</div>
+          <div class="review-verified">✅ Verified Purchase</div>
+        </div>
+      </div>
+      <div class="review-product">Wholesale Kurti Bundle</div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">Jai Shri Radhe! Itni sundar designs hain yahan. Maine apni beti ke liye suit liya — usne bahut pasand kiya. Georgette fabric ekdum premium lagta hai. Thank you so much!</p>
+      <div class="review-author">
+        <div class="review-avatar">M</div>
+        <div>
+          <div class="review-name">Meena Agarwal</div>
+          <div class="review-city">Agra, UP</div>
+          <div class="review-verified">✅ Verified Purchase</div>
+        </div>
+      </div>
+      <div class="review-product">Georgette Suit Set</div>
+    </div>
+    <div class="review-card reveal reveal-d1">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">Amazing experience! The cotton kurtis are so comfortable for daily wear. I've already ordered 3 times and every time the quality is consistent. Great customer service on WhatsApp!</p>
+      <div class="review-author">
+        <div class="review-avatar">A</div>
+        <div>
+          <div class="review-name">Anjali Singh</div>
+          <div class="review-city">Lucknow, UP</div>
+          <div class="review-verified">✅ Verified Purchase</div>
+        </div>
+      </div>
+      <div class="review-product">Cotton Kurti</div>
+    </div>
+    <div class="review-card reveal reveal-d2">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">Maine pehli baar online order kiya tha, thoda dara tha — lekin ekdum best experience raha! Size bilkul sahi tha. Aur price itna reasonable hai. Wholesale ke liye best choice!</p>
+      <div class="review-author">
+        <div class="review-avatar">K</div>
+        <div>
+          <div class="review-name">Kavita Rani</div>
+          <div class="review-city">Jaipur, Rajasthan</div>
+          <div class="review-verified">✅ Verified Purchase</div>
+        </div>
+      </div>
+      <div class="review-product">Salwar Kameez Set</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ INSTAGRAM STRIP ══ -->
+<div class="instagram-strip">
+  <div class="ig-title">Follow Our Divine Collections</div>
+  <div class="ig-sub">Stay updated with latest arrivals, styling tips & festive offers on Social Media</div>
+  <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+    <a href="https://instagram.com" target="_blank" class="ig-handle-btn">
+      📸 @BWholesaleClothHouse
+    </a>
+    <a href="https://facebook.com" target="_blank" class="ig-handle-btn" style="background:rgba(24,119,242,0.2);border-color:rgba(255,255,255,0.3);">
+      👍 B Wholesale Cloth House
+    </a>
+  </div>
+</div>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand-name">🪷 B Wholesale Cloth House</div>
+      <div class="footer-brand-sub">Vrindavan · Divine Kurtis & Suits</div>
+      <p class="footer-desc">Premium quality kurtis and suits at wholesale prices. Inspired by the divine essence of Vrindavan. Delivering across India with love and devotion.</p>
+      <div class="footer-social">
+        <a href="https://instagram.com" target="_blank" title="Instagram">📸</a>
+        <a href="https://facebook.com" target="_blank" title="Facebook">👍</a>
+        <a href="https://wa.me/919557689733" target="_blank" title="WhatsApp">💬</a>
+        <a href="mailto:info@bwholesaleclothhouse.com" title="Email">✉️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">🏠 Home</a></li>
+        <li><a href="#categories">✨ Collections</a></li>
+        <li><a href="#products">👗 Products</a></li>
+        <li><a href="#order">📋 Order Now</a></li>
+        <li><a href="#reviews">⭐ Reviews</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Categories</h4>
+      <ul>
+        <li><a href="#">Printed Kurtis</a></li>
+        <li><a href="#">Anarkali Suits</a></li>
+        <li><a href="#">Salwar Kameez</a></li>
+        <li><a href="#">Cotton Kurtis</a></li>
+        <li><a href="#">Georgette Suits</a></li>
+        <li><a href="#">Ethnic Sets</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <ul>
+        <li><a href="tel:9557689733">📞 +91 9557689733</a></li>
+        <li><a href="#">📍 Vrindavan, UP, India</a></li>
+        <li><a href="#">🕐 Mon–Sat: 9AM–8PM</a></li>
+      </ul>
+      <a href="https://wa.me/919557689733?text=Jai%20Shri%20Radhe!%20I%20want%20to%20enquire." target="_blank" class="footer-wa-link" style="margin-top:14px;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#25d366"><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.445h.006c6.585 0 11.946-5.336 11.949-11.896.002-3.176-1.24-6.165-3.48-8.448zM12.045 21.785h-.004c-1.774 0-3.513-.474-5.031-1.37l-.361-.214-3.741.977.998-3.645-.235-.374c-.99-1.574-1.512-3.393-1.511-5.26C2.163 6.484 6.67 2 12.048 2c2.605.001 5.051 1.012 6.891 2.848 1.84 1.837 2.853 4.28 2.852 6.879-.003 5.368-4.51 9.851-9.746 9.058zM17.472 14.382c-.297-.148-1.758-.868-2.031-.967-.272-.099-.47-.148-.669.148-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.148-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.149-.172.198-.296.297-.495.1-.198.05-.372-.025-.521-.074-.148-.668-1.612-.916-2.207-.241-.58-.486-.501-.668-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.273.297-1.04 1.016-1.04 2.479 0 1.463 1.065 2.876 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+        Chat on WhatsApp
+      </a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 B Wholesale Cloth House · All Rights Reserved · Vrindavan, India</div>
+    <div class="footer-love">Made with <span>🙏</span> Jai Shri Radhe</div>
+  </div>
+</footer>
+
+<script>
+// ══ PRODUCT DATA ══
+const products = [
+  {id:1,name:'Radha Print Cotton Kurti',category:'kurti',material:'Pure Cotton',price:649,oldPrice:999,discount:'35% OFF',sizes:['S','M','L','XL','XXL'],emoji:'👘',tag:'BESTSELLER',img:'https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=400&q=80'},
+  {id:2,name:'Anarkali Georgette Suit Set',category:'suit',material:'Georgette + Dupatta',price:1299,oldPrice:1899,discount:'32% OFF',sizes:['S','M','L','XL'],emoji:'🥻',tag:'NEW',img:'https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&q=80'},
+  {id:3,name:'Floral Chiffon Kurti',category:'kurti',material:'Chiffon',price:749,oldPrice:1099,discount:'32% OFF',sizes:['XS','S','M','L','XL'],emoji:'🌸',tag:'POPULAR',img:'https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=400&q=80'},
+  {id:4,name:'Silk Embroidered Suit',category:'suit anarkali',material:'Silk Blend',price:1899,oldPrice:2799,discount:'32% OFF',sizes:['S','M','L','XL','XXL'],emoji:'💎',tag:'PREMIUM',img:'https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=400&q=80'},
+  {id:5,name:'Daily Wear Cotton Kurti',category:'kurti cotton',material:'100% Cotton',price:449,oldPrice:699,discount:'36% OFF',sizes:['S','M','L','XL','XXL','3XL'],emoji:'☀️',tag:'BESTSELLER',img:'https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=400&q=80'},
+  {id:6,name:'Heavy Anarkali Suit',category:'suit anarkali',material:'Art Silk + Net',price:2499,oldPrice:3499,discount:'29% OFF',sizes:['S','M','L','XL'],emoji:'👑',tag:'FESTIVE',img:'https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&q=80'},
+  {id:7,name:'Block Print Kurti',category:'kurti cotton',material:'Cotton Cambric',price:549,oldPrice:849,discount:'35% OFF',sizes:['S','M','L','XL','XXL'],emoji:'🎨',tag:'NEW',img:'https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=400&q=80'},
+  {id:8,name:'Salwar Kameez Set',category:'suit',material:'Crepe + Dupatta',price:999,oldPrice:1499,discount:'33% OFF',sizes:['XS','S','M','L','XL','XXL'],emoji:'🌺',tag:'POPULAR',img:'https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=400&q=80'},
+  {id:9,name:'Rayon Straight Kurti',category:'kurti',material:'Rayon',price:599,oldPrice:899,discount:'33% OFF',sizes:['S','M','L','XL','XXL'],emoji:'🌻',tag:'NEW',img:'https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=400&q=80'},
+  {id:10,name:'Wedding Palazzo Suit',category:'suit',material:'Georgette + Palazzo',price:1599,oldPrice:2499,discount:'36% OFF',sizes:['S','M','L','XL'],emoji:'💫',tag:'WEDDING',img:'https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&q=80'},
+  {id:11,name:'Kurti with Pant Set',category:'kurti cotton',material:'Cotton Blend',price:799,oldPrice:1199,discount:'33% OFF',sizes:['S','M','L','XL','XXL'],emoji:'👒',tag:'SET',img:'https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=400&q=80'},
+  {id:12,name:'Long Kurta with Dupatta',category:'suit anarkali',material:'Crepe',price:1099,oldPrice:1599,discount:'31% OFF',sizes:['S','M','L','XL','XXL'],emoji:'🌷',tag:'TRENDING',img:'https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=400&q=80'},
+];
+
+let basket = [];
+let currentFilter = 'all';
+
+// ══ RENDER PRODUCTS ══
+function renderProducts(filter='all'){
+  const grid = document.getElementById('productsGrid');
+  const filtered = filter==='all' ? products : products.filter(p=>p.category.includes(filter));
+  grid.innerHTML = filtered.map(p=>`
+    <div class="prod-card reveal">
+      <span class="prod-badge ${p.tag==='NEW'?'new':''}">${p.tag}</span>
+      <div class="prod-wishlist" onclick="event.stopPropagation()" title="Wishlist">🤍</div>
+      <div class="prod-img">
+        <img src="${p.img}" alt="${p.name}" loading="lazy">
+        <div class="prod-quick-view" onclick="addToBasket(${p.id})">🛒 Add to Basket</div>
+      </div>
+      <div class="prod-info">
+        <div class="prod-category">${p.category.split(' ')[0].toUpperCase()}</div>
+        <div class="prod-name">${p.name}</div>
+        <div class="prod-material">📦 ${p.material}</div>
+        <div class="prod-sizes">
+          ${p.sizes.map(s=>`<div class="prod-size">${s}</div>`).join('')}
+        </div>
+        <div class="prod-bottom">
+          <div class="prod-price">
+            <div class="prod-price-main">₹${p.price}</div>
+            <div class="prod-price-old">₹${p.oldPrice}</div>
+            <div class="prod-discount">✅ ${p.discount}</div>
+          </div>
+          <div class="prod-actions">
+            <button class="add-basket-btn" onclick="addToBasket(${p.id})">🛒 Add</button>
+            <a href="https://wa.me/919557689733?text=Jai%20Shri%20Radhe!%20I%20want%20to%20buy%20*${encodeURIComponent(p.name)}*%20(₹${p.price}).%20Please%20confirm%20availability." target="_blank" class="buy-now-btn">⚡ Buy</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  `).join('');
+  // Trigger reveal
+  setTimeout(()=>{grid.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));},100);
+}
+
+function filterProducts(cat, btn){
+  currentFilter = cat;
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  if(btn) btn.classList.add('active');
+  document.getElementById('products').scrollIntoView({behavior:'smooth'});
+  renderProducts(cat);
+}
+
+// ══ BASKET ══
+function addToBasket(id){
+  const p = products.find(x=>x.id===id);
+  if(!p) return;
+  const existing = basket.find(x=>x.id===id);
+  if(existing){ existing.qty++; }
+  else { basket.push({...p,qty:1}); }
+  updateBasketUI();
+  // Flash effect on button
+  const count = document.getElementById('basketCountNav');
+  count.style.transform='scale(1.4)';
+  count.style.background='#22a055';
+  setTimeout(()=>{count.style.transform='scale(1)';count.style.background='';},300);
+  showToast(`${p.emoji} ${p.name} added to basket!`);
+}
+
+function removeFromBasket(id){
+  basket = basket.filter(x=>x.id!==id);
+  updateBasketUI();
+}
+
+function changeQty(id,delta){
+  const item = basket.find(x=>x.id===id);
+  if(!item) return;
+  item.qty += delta;
+  if(item.qty <= 0) removeFromBasket(id);
+  else updateBasketUI();
+}
+
+function updateBasketUI(){
+  const total = basket.reduce((s,x)=>s+(x.price*x.qty),0);
+  const count = basket.reduce((s,x)=>s+x.qty,0);
+  document.getElementById('basketCountNav').textContent = count;
+
+  const itemsEl = document.getElementById('basketItems');
+  const emptyEl = document.getElementById('basketEmpty');
+  document.getElementById('basketTotal').textContent = '₹'+total.toLocaleString('en-IN');
+
+  if(basket.length===0){
+    itemsEl.innerHTML = '';
+    itemsEl.appendChild(emptyEl);
+    emptyEl.style.display='flex';
+  } else {
+    emptyEl.style.display='none';
+    itemsEl.innerHTML = basket.map(item=>`
+      <div class="basket-item">
+        <div class="basket-item-img">
+          <img src="${item.img}" alt="${item.name}">
+        </div>
+        <div class="basket-item-info">
+          <div class="basket-item-name">${item.name}</div>
+          <div class="basket-item-variant">${item.material}</div>
+          <div class="basket-item-price">₹${(item.price*item.qty).toLocaleString('en-IN')}</div>
+          <div class="basket-item-qty">
+            <button class="qty-btn" onclick="changeQty(${item.id},-1)">−</button>
+            <span class="qty-val">${item.qty}</span>
+            <button class="qty-btn" onclick="changeQty(${item.id},1)">+</button>
+            <button class="basket-remove" onclick="removeFromBasket(${item.id})">🗑️</button>
+          </div>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  // Build WhatsApp order message
+  const orderMsg = basket.map(i=>`• ${i.name} (Qty: ${i.qty}) — ₹${i.price*i.qty}`).join('%0A');
+  const waMsg = `Jai%20Shri%20Radhe!%20I%20want%20to%20order%20from%20B%20Wholesale%20Cloth%20House:%0A%0A${encodeURIComponent(basket.map(i=>`• ${i.name} x${i.qty} = ₹${i.price*i.qty}`).join('\n'))}%0A%0ATotal%3A%20₹${total}`;
+  document.getElementById('basketWaBtn').href = `https://wa.me/919557689733?text=${waMsg}`;
+}
+
+function toggleBasket(){
+  document.getElementById('basketOverlay').classList.toggle('open');
+  document.body.style.overflow = document.getElementById('basketOverlay').classList.contains('open') ? 'hidden' : '';
+}
+function closeBasket(e){
+  if(e.target===document.getElementById('basketOverlay')) toggleBasket();
+}
+
+// ══ TOAST NOTIFICATION ══
+function showToast(msg){
+  let t = document.getElementById('toast');
+  if(!t){ t=document.createElement('div'); t.id='toast'; Object.assign(t.style,{position:'fixed',bottom:'100px',left:'50%',transform:'translateX(-50%) translateY(20px)',background:'linear-gradient(135deg,#7b1c2e,#e8821a)',color:'#fff',padding:'12px 24px',borderRadius:'8px',fontSize:'0.82rem',fontWeight:'600',zIndex:'9999',opacity:'0',transition:'all 0.3s',whiteSpace:'nowrap',boxShadow:'0 4px 20px rgba(0,0,0,0.3)',letterSpacing:'1px',fontFamily:"'Hind',sans-serif"}); document.body.appendChild(t); }
+  t.textContent = msg;
+  t.style.opacity='1'; t.style.transform='translateX(-50%) translateY(0)';
+  clearTimeout(t._timer);
+  t._timer = setTimeout(()=>{ t.style.opacity='0'; t.style.transform='translateX(-50%) translateY(20px)'; },2500);
+}
+
+// ══ MOBILE MENU ══
+function openMobileMenu(){ document.getElementById('mobileMenu').classList.add('open'); document.body.style.overflow='hidden'; }
+function closeMobileMenu(){ document.getElementById('mobileMenu').classList.remove('open'); document.body.style.overflow=''; }
+
+// ══ SCROLL REVEAL ══
+const revealObserver = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('visible'); revealObserver.unobserve(e.target); }});
+},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
+
+// ══ FORMSPREE FORM ══
+document.getElementById('orderForm').addEventListener('submit', async function(e){
+  e.preventDefault();
+  const btn = document.getElementById('submitBtn');
+  btn.textContent='🙏 Sending...'; btn.disabled=true;
+  try{
+    const res = await fetch('https://formspree.io/f/xbdwpbdp',{method:'POST',body:new FormData(this),headers:{Accept:'application/json'}});
+    if(res.ok){
+      document.getElementById('form-success').style.display='block';
+      document.getElementById('form-error').style.display='none';
+      this.reset(); btn.textContent='✅ Sent!';
+      setTimeout(()=>{btn.textContent='🙏 Send Order Enquiry';btn.disabled=false;},4000);
+    } else { throw new Error(); }
+  } catch {
+    document.getElementById('form-error').style.display='block';
+    document.getElementById('form-success').style.display='none';
+    btn.textContent='🙏 Send Order Enquiry'; btn.disabled=false;
+  }
+});
+
+// ══ WISHLIST TOGGLE ══
+document.addEventListener('click',e=>{
+  if(e.target.classList.contains('prod-wishlist')){
+    e.target.textContent = e.target.textContent==='🤍' ? '❤️' : '🤍';
+  }
+});
+
+// ══ INIT ══
+renderProducts();
+// Re-observe after render
+setTimeout(()=>{
+  document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
+},200);
+
+// ══ NAVBAR SCROLL EFFECT ══
+window.addEventListener('scroll',()=>{
+  const nav = document.querySelector('nav');
+  if(window.scrollY>60) nav.style.boxShadow='0 8px 40px rgba(123,28,46,0.2)';
+  else nav.style.boxShadow='0 4px 30px rgba(123,28,46,0.12)';
+});
+
+// ══ WA FLOAT SHOW ON SCROLL ══
+const waFloat=document.querySelector('.wa-float');
+waFloat.style.opacity='0';waFloat.style.transition='opacity 0.5s,transform 0.3s';
+window.addEventListener('scroll',()=>{ waFloat.style.opacity=window.scrollY>300?'1':'0'; });
+setTimeout(()=>{ waFloat.style.opacity='1'; },2000);
+</script>
+</body>
+</html>
